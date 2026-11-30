@@ -1,0 +1,21 @@
+# Distância máxima (em blocos) que o raio pode ser invocado.
+range: 100
+
+# Tempo de espera entre um raio e outro, em segundos. Use 0 para sem espera.
+cooldown-seconds: 1.0
+
+# true  = raio de verdade (causa dano, incendeia, transforma aldeões em bruxas, etc.)
+# false = só o efeito visual e o som, sem dano e sem fogo.
+real-lightning: true
+
+# Se true, o graveto some do inventário depois de um uso (modo "uso único").
+consume-on-use: false
+
+messages:
+  given: "&eVocê recebeu o &6Graveto do Trovão&e!"
+  given-other: "&eVocê deu o Graveto do Trovão para &6%player%&e."
+  no-permission: "&cVocê não tem permissão para isso."
+  player-not-found: "&cJogador não encontrado."
+  console-needs-player: "&cEsse comando precisa de um jogador. Use: /graveto <jogador>"
+  too-far: "&cNenhum alvo no alcance."
+  cooldown: "&cAguarde &e%seconds%s&c para usar de novo."

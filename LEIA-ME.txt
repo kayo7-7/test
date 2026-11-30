@@ -1,0 +1,17 @@
+GRAVETO DO TROVÃO (Paper 26.3 / Java 25)
+
+COMO COMPILAR
+1. Instale o JDK 25 e o Gradle (ou abra a pasta no IntelliJ IDEA, que faz tudo sozinho).
+2. Dentro desta pasta, rode:   gradle build
+3. O plugin fica em:           build/libs/GravetoRaio-1.0.0.jar
+4. Coloque o .jar na pasta "plugins" do servidor Paper 26.3 e reinicie.
+
+COMO USAR
+- /graveto            -> te dá o Graveto do Trovão (precisa ser OP ou ter gravetoraio.give)
+- /graveto <jogador>  -> dá o graveto para outro jogador
+- Segure o graveto e clique com o botão direito (no ar ou num bloco) para
+  invocar um raio no ponto que você está mirando.
+
+CONFIGURAÇÃO
+Edite plugins/GravetoRaio/config.yml: alcance, tempo de espera, raio de verdade
+ou só efeito visual, modo de uso único e todas as mensagens.
